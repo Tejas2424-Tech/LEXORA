@@ -1,0 +1,35 @@
+/**/node_modules/
+/**/.next/
+/**/venv/
+/**/__pycache__/
+/**/.env
+/**/.env.local
+/**/chroma_db/
+/**/Sentence_transformers/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Frontend build files
+.next/
+out/
+dist/
+build/
+
+# Vector databases and local data
+chroma_db/
+Sentence_transformers/
+
+# Logs and system files
+*.log
+.DS_Store
+.vscode/
+.idea/
