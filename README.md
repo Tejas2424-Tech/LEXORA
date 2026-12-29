@@ -2,7 +2,7 @@
 
 LEXORA is a complete, production-ready, full-stack Retrieval-Augmented Generation (RAG) application specifically designed for Legal and Compliance domains. It securely processes PDF documents, stores them in a Supabase pgvector database, and uses state-of-the-art LLMs to provide factual, context-based answers with precise source citations.
 
-## 🌟 Features
+##  Features
 
 - **End-to-End RAG Workflows**: Ingest, embed, chunk, and retrieve answers strictly from your private documents.
 - **Real-Time Streaming**: Token-by-token streaming chat interface powered by Server-Sent Events (SSE) for instantaneous responses.
@@ -13,7 +13,7 @@ LEXORA is a complete, production-ready, full-stack Retrieval-Augmented Generatio
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 ### Backend (Python)
 - **Framework**: FastAPI (High performance, async-first backend)
@@ -30,7 +30,7 @@ LEXORA is a complete, production-ready, full-stack Retrieval-Augmented Generatio
 
 ---
 
-## 🚀 Setup & Installation (Local Development)
+##  Setup & Installation (Local Development)
 
 ### Prerequisites
 1. **Python 3.10+** installed
